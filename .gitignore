@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+.env*
+!.env.example
+.DS_Store
+*.log
+
+# Local tooling / build cache
+.claude/
+.agent/
+*.tsbuildinfo
+
+# Vercel
+.vercel
